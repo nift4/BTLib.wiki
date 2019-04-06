@@ -125,7 +125,7 @@ Returns the State(One of [STATE_NONE](#STATE_NONE) [STATE_LISTEN](#STATE_LISTEN)
 ## startServer
 > public void startServer()
 
-Listen for connections. [Sets the state.](#STATE_LISTEN) It's recommened to call [makeDiscoverable()](#makeFiscoverable) before.
+Listen for connections. [Sets the state.](#STATE_LISTEN) It's recommened to call [makeDiscoverable()](#makeDiscoverable) before.
 
 ## connect
 > public void connect(android.bluetooth.BluetoothDevice device, boolean secure)
