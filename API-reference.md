@@ -106,3 +106,18 @@ Used with [getState()](#getState) to indendicate that we're connected.
 > public boolean newMessageAvailable()
 
 Returns true if a new message recived.
+
+## read
+> public BtData read()
+
+Returns a recived message or null if nothing recived. Doesnt blocks.
+
+## getNoneReason
+> public int getNoneReason()
+
+Returns the none reason(One of [NONE_REASON_NOT_STARTED](#NONE_REASON_NOT_STARTED)[NONE_REASON_CONN_FAIL](#NONE_REASON_CONN_FAIL) [NONE_REASON_CONN_LOST](#NONE_REASON_CONN_LOST) or [NONE_REASON_STOP](#NONE_REASON_STOP)). NOTE: Only call if [State](#getState) is [None](#STATE_NONE)
+
+## getState
+> public int getState()
+
+Returns the State(One of [STATE_NONE](#STATE_NONE) [STATE_LISTEN](#STATE_LISTEN) [STATE_CONNECTING](#STATE_CONNECTING) or [STATE_CONNECTED](#STATE_CONNECTED)).
