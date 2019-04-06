@@ -46,3 +46,40 @@ IMPORTANT: Needs a properly configured [getDeviceSelectorResult()](#getDeviceSel
 > public android.bluetooth.BluetoothDevice getDeviceSelectorResult(int requestCode, int resultCode, android.content.Intent data)
 
 Returns the selected BluetoothDevice from the dialog or returns `null` if the result wasn't from device selector.
+
+## BtData
+> public static class
+
+Has `byte[]` buffer and `int` bytes.
+bytes is valid bytes from buffer
+.
+
+## NoBluetoothAdapterFoundException
+> public static class extends Exception
+
+Thrown by the constructor if no bluetooth adapter was found.
+
+## BluetoothDisabledException
+> public static class extends Exception
+
+Throws when Bluetooth is disabled and can't be enabled.
+
+## STATE_NONE
+> public static int
+
+Used with [getState()](#getState) to indendicate that we're doing nothing. To get tge reason, call [getNoneReason()](#getNoneReason).
+
+## STATE_LISTEN
+> public static int
+
+Used with [getState()](#getState) to indendicate that we're listening for connection requests.
+
+## STATE_CONNECTING
+> public static int
+
+Used with [getState()](#getState) to indendicate tgat we're trying to connect.
+
+## STATE_CONNECTED
+> public static int
+
+Used with [getState()](#getState) to indendicate that we're connected.
