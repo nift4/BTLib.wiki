@@ -14,3 +14,24 @@ Used with [getNoneReason()](#getNoneReason) to indicate that the connection was 
 > public static int
 
 Used with [getNoneReason()](#getNoneReason) to indicate that the Bluetooth Service never started.
+
+## NONE_REASON_STOP
+> public static int
+
+Used with [getNoneReason()](#getNoneReason) to indicate that the Bluetooth Service was [stopped](#stop)
+
+## NONE_REASON_CONN_FAIL
+> public static int
+
+Used with [getNoneReason()](#getNoneReason) to indicate that the Connection is failed.
+
+## Callback
+> public static interface
+
+Used for some callback methods.
+### callback
+> public void callback();
+## enableBluetooth
+> public void enableBluetooth([Callback](#Callback) x);
+
+Enable Bluetooth. IMPORTANT: Needs a properly configured [getDeviceSelectorResult()](#getDeviceSelectorResult)
