@@ -5,6 +5,24 @@ This page only documents API methods/classes, not internal methods/classes.
 > public static class
 
 This class does all the work to setup and manage Bluetooth connections.
+
+## Constructor 1
+> public BluetoothService(android.app.Activity context, java.lang.UUID secureUuid, java.lang.UUID insecureUuid)
+
+context is needed.
+Give simply two hard-coded random UUIDs to the constructor.
+Difference to Constructor 2: Doesn't enables Bluetooth.
+
+
+## Constructor 2
+> public BluetoothService(android.app.Activity context, java.lang.UUID secureUuid, java.lang.UUID insecureUuid, final [Callback](#Callback) enablerCallback, final [Callback](#Callback) failedCallback)
+
+context is needed.
+Give simply two hard-coded random UUIDs to the constructor.
+enablerCallback is called when Bluetooth is enabled.
+failedCallback is called when Bluetooth usn't enabled and the user cancelled the Bluetooth enable request.
+Difference to Constructor 1: Enables Bluetooth if needed.
+
 ## NONE_REASON_CONN_LOST
 > public static int
 
@@ -83,3 +101,4 @@ Used with [getState()](#getState) to indendicate tgat we're trying to connect.
 > public static int
 
 Used with [getState()](#getState) to indendicate that we're connected.
+
