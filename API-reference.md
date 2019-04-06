@@ -132,7 +132,8 @@ Listen for connections. [Sets the state.](#STATE_LISTEN) It's recommened to call
 
 Connect to another BluetoothDevice. A [server](#startServer) must running there if using BTLib.
  
-!TODO! Add explaination for secure/insecure
+If you're pairing devices, insecure mode should not show a pair dialog. This makes your App vulberable for Man-in-the-Middle
+. You should use secure, but I won't force it.
 
 ## makeDiscoverable
 > public void makeDiscoverable()
