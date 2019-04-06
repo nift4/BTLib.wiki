@@ -121,3 +121,33 @@ Returns the none reason(One of [NONE_REASON_NOT_STARTED](#NONE_REASON_NOT_STARTE
 > public int getState()
 
 Returns the State(One of [STATE_NONE](#STATE_NONE) [STATE_LISTEN](#STATE_LISTEN) [STATE_CONNECTING](#STATE_CONNECTING) or [STATE_CONNECTED](#STATE_CONNECTED)).
+
+## startServer
+> public void startServer()
+
+Listen for connections. [Sets the state.](#STATE_LISTEN) It's recommened to call [makeDiscoverable()](#makeFiscoverable) before.
+
+## connect
+> public void connect(android.bluetooth.BluetoothDevice device, boolean secure)
+
+!TODO! Add explaination for secure/insecure
+
+## makeDiscoverable
+> public void makeDiscoverable()
+
+Make this device visible for other devices.
+
+## stop
+> public void stop()
+
+Stop anything BluetoothService-related.
+
+## write
+> public void write(byte[] out)
+
+out is data to send
+
+## AboutActivity
+> public static class extends android.app.Activity
+
+Run this to show a small about BTLib window.
