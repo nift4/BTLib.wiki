@@ -95,7 +95,7 @@ Used with [getState()](#getState) to indendicate that we're listening for connec
 ## STATE_CONNECTING
 > public static int
 
-Used with [getState()](#getState) to indendicate tgat we're trying to connect.
+Used with [getState()](#getState) to indendicate that we're trying to connect.
 
 ## STATE_CONNECTED
 > public static int
