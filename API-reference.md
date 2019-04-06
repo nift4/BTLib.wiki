@@ -35,3 +35,14 @@ Used for some callback methods.
 > public void enableBluetooth([Callback](#Callback) x);
 
 Enable Bluetooth. IMPORTANT: Needs a properly configured [getDeviceSelectorResult()](#getDeviceSelectorResult)
+
+## showDeviceSelector
+> public void showDeviceSelector()
+
+Shows the Device Selector
+IMPORTANT: Needs a properly configured [getDeviceSelectorResult()](#getDeviceSelectorResult)
+
+## getDeviceSelectorResult
+> public android.bluetooth.BluetoothDevice getDeviceSelectorResult(int requestCode, int resultCode, android.content.Intent data)
+
+Returns the selected BluetoothDevice from the dialog or returns `null` if the result wasn't from device selector.
