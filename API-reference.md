@@ -7,7 +7,7 @@ This page only documents API methods/classes, not internal methods/classes.
 This class does all the work to setup and manage Bluetooth connections.
 
 ## Constructor 1
-> public BluetoothService(android.app.Activity context, java.lang.UUID secureUuid, java.lang.UUID insecureUuid)
+> public BluetoothService(android.app.Activity context, java.util.UUID secureUuid, java.util.UUID insecureUuid)
 
 context is needed.
 Give simply two hard-coded random UUIDs to the constructor.
@@ -15,7 +15,7 @@ Difference to Constructor 2: Doesn't enables Bluetooth.
 
 
 ## Constructor 2
-> public BluetoothService(android.app.Activity context, java.lang.UUID secureUuid, java.lang.UUID insecureUuid, final [Callback](#Callback) enablerCallback, final [Callback](#Callback) failedCallback)
+> public BluetoothService(android.app.Activity context, java.util.UUID secureUuid, java.util.UUID insecureUuid, final [Callback](#Callback) enablerCallback, final [Callback](#Callback) failedCallback)
 
 context is needed.
 Give simply two hard-coded random UUIDs to the constructor.
@@ -102,3 +102,7 @@ Used with [getState()](#getState) to indendicate tgat we're trying to connect.
 
 Used with [getState()](#getState) to indendicate that we're connected.
 
+## newMessageAvaiable
+> public boolean newMessageAvailable()
+
+Returns true if a new message recived.
