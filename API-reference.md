@@ -147,7 +147,7 @@ Stop anything BluetoothService-related.
 ## write
 > public void write(byte[] out)
 
-out is data to send
+Send data out to the other device.
 
 ## AboutActivity
 > public static class extends android.app.Activity
