@@ -130,6 +130,8 @@ Listen for connections. [Sets the state.](#STATE_LISTEN) It's recommened to call
 ## connect
 > public void connect(android.bluetooth.BluetoothDevice device, boolean secure)
 
+Connect to another BluetoothDevice. A [server](#startServer) must running there if using BTLib.
+ 
 !TODO! Add explaination for secure/insecure
 
 ## makeDiscoverable
