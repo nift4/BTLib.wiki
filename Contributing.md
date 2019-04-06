@@ -1,0 +1,1 @@
+Read [the Contribution rules](https://github.com/nift4/BTLib/master/tree/CONTRIBUTING.md) and make a Issue/Pull request.
