@@ -67,7 +67,7 @@ Throws when Bluetooth is disabled and can't be enabled.
 ## STATE_NONE
 > public static int
 
-Used with [getState()](#getState) to indendicate that we're doing nothing. To get tge reason, call [getNoneReason()](#getNoneReason).
+Used with [getState()](#getState) to indendicate that we're doing nothing. To get the reason, call [getNoneReason()](#getNoneReason).
 
 ## STATE_LISTEN
 > public static int
