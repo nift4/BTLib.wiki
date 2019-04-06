@@ -152,4 +152,4 @@ Send data out to the other device.
 ## AboutActivity
 > public static class extends android.app.Activity
 
-Run this to show a small about BTLib window.
+Run this to show a small about BTLib window. Shows needed License Information.
