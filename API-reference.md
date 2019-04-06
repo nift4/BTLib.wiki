@@ -115,7 +115,7 @@ Returns a recived message or null if nothing recived. Doesnt blocks.
 ## getNoneReason
 > public int getNoneReason()
 
-Returns the none reason(One of [NONE_REASON_NOT_STARTED](#NONE_REASON_NOT_STARTED)[NONE_REASON_CONN_FAIL](#NONE_REASON_CONN_FAIL) [NONE_REASON_CONN_LOST](#NONE_REASON_CONN_LOST) or [NONE_REASON_STOP](#NONE_REASON_STOP)). NOTE: Only call if [State](#getState) is [None](#STATE_NONE)
+Returns the none reason(One of [NONE_REASON_NOT_STARTED](#NONE_REASON_NOT_STARTED) [NONE_REASON_CONN_FAIL](#NONE_REASON_CONN_FAIL) [NONE_REASON_CONN_LOST](#NONE_REASON_CONN_LOST) or [NONE_REASON_STOP](#NONE_REASON_STOP)). NOTE: Only call if [State](#getState) is [None](#STATE_NONE)
 
 ## getState
 > public int getState()
