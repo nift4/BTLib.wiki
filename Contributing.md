@@ -1,1 +1,1 @@
-Read [the Contribution rules](https://github.com/nift4/BTLib/master/tree/CONTRIBUTING.md) and make a Issue/Pull request.
+Read [the Contribution rules](https://github.com/nift4/BTLib/tree/master/CONTRIBUTING.md) and make a Issue/Pull request.
